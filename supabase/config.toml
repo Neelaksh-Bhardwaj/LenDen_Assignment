@@ -1,0 +1,10 @@
+project_id = "fkmcbfsjtgjpepngjerm"
+
+[functions.encrypt-aadhaar]
+verify_jwt = true
+
+[functions.decrypt-aadhaar]
+verify_jwt = true
+
+[functions.validate-token]
+verify_jwt = true
